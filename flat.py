@@ -14,6 +14,7 @@ st.set_page_config(
     page_icon="📊",
     layout="wide"
 )
+st.image("NQH.svg", caption="", width=400)
 
 st.markdown("""
 <style>
@@ -22,7 +23,7 @@ st.markdown("""
     color: #F1F5F9;
 }
 section[data-testid="stSidebar"] {
-    background-color: #292313;
+    background-color: #244A78;
 }
 h1, h2, h3 {
     color: #6cb42d;
@@ -682,5 +683,14 @@ st.markdown("---")
 
 st.caption(
     "NOPAL QUANT | Quantitative Decision Tools | "
-    "Yahoo Finance"
+    "oportunities always"
 )
+
+
+st.markdown("[App Bitcoin](https://app-bitcoin-zdpaws8phg4pmnvyfatacf.streamlit.app/)")
+st.markdown("[Análisis financiero](https://retoactinver-7ugnxpfgupkdufnskngbvg.streamlit.app/)")
+st.markdown("[Quantum analysis](https://appquantum-zbioqwq62gsyfz36cqjeoj.streamlit.app/)")
+st.markdown("[Reforcement Learning](https://b8rvvwhhdmfegkkcpwreoc.streamlit.app/)")
+st.markdown("[Simult. Simulación Monte Carlo](https://simulmc-kq7fbvqbafqnateomyp8qp.streamlit.app/)")
+st.markdown("[Simulación Monte Carlo](https://dr42zwffvmeo7pls3snkuv.streamlit.app/)")
+st.markdown("[VaR-Drawdown](https://appvar-kj9zh5egahy4lfhwrkf732.streamlit.app/)")
