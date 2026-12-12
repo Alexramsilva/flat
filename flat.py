@@ -101,30 +101,32 @@ interval = st.sidebar.selectbox(
 )
 
 window = st.sidebar.slider(
-    "Ventana de análisis (sesiones)",
+    "Ventana de análisis",
     5, 100, 20
 )
 
 range_limit = st.sidebar.slider(
     "Rango máximo (%)",
-    0.1, 10.0, 2.0, 0.1
+    1.0, 15.0, 5.0, 0.5
 )
 
 slope_limit = st.sidebar.slider(
-    "Pendiente máxima absoluta (% diario)",
-    0.01, 1.0, 0.05, 0.01
+    "Pendiente máxima diaria (%)",
+    0.01, 1.0, 0.15, 0.01
 )
 
 vol_limit = st.sidebar.slider(
     "Volatilidad diaria máxima (%)",
-    0.05, 3.0, 0.50, 0.05
+    0.1, 3.0, 1.0, 0.1
 )
+
 
 batch_size = st.sidebar.slider(
     "Tickers por descarga",
     5, 50, 20
 )
-
+####
+####
 # ==========================================================
 # DESCARGA DE PRECIOS
 # ==========================================================
